@@ -7,6 +7,7 @@
 | [0485-max-consecutive-ones](https://github.com/PrasunBagdi/leetcode/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/PrasunBagdi/leetcode/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
 | [0896-monotonic-array](https://github.com/PrasunBagdi/leetcode/tree/main/0896-monotonic-array/) | Easy |
+| [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/PrasunBagdi/leetcode/tree/main/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/PrasunBagdi/leetcode/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
