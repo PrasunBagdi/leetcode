@@ -9,6 +9,7 @@
 | [0896-monotonic-array](https://github.com/PrasunBagdi/leetcode/tree/main/0896-monotonic-array/) | Easy |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/PrasunBagdi/leetcode/tree/main/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/PrasunBagdi/leetcode/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
+| [1752-check-if-array-is-sorted-and-rotated](https://github.com/PrasunBagdi/leetcode/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
