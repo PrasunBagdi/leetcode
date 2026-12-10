@@ -20,6 +20,7 @@
 | ------- | ------- |
 | [0125-valid-palindrome](https://github.com/PrasunBagdi/leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PrasunBagdi/leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0344-reverse-string](https://github.com/PrasunBagdi/leetcode/tree/main/0344-reverse-string/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -28,4 +29,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0125-valid-palindrome](https://github.com/PrasunBagdi/leetcode/tree/main/0125-valid-palindrome/) | Easy |
+| [0344-reverse-string](https://github.com/PrasunBagdi/leetcode/tree/main/0344-reverse-string/) | Easy |
 <!---LeetCode Topics End-->
