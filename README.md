@@ -4,6 +4,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/PrasunBagdi/leetcode/tree/main/0011-container-with-most-water/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PrasunBagdi/leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/PrasunBagdi/leetcode/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/PrasunBagdi/leetcode/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
@@ -20,6 +21,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/PrasunBagdi/leetcode/tree/main/0011-container-with-most-water/) | Medium |
 | [0125-valid-palindrome](https://github.com/PrasunBagdi/leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PrasunBagdi/leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0344-reverse-string](https://github.com/PrasunBagdi/leetcode/tree/main/0344-reverse-string/) | Easy |
@@ -33,4 +35,8 @@
 | ------- | ------- |
 | [0125-valid-palindrome](https://github.com/PrasunBagdi/leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0344-reverse-string](https://github.com/PrasunBagdi/leetcode/tree/main/0344-reverse-string/) | Easy |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0011-container-with-most-water](https://github.com/PrasunBagdi/leetcode/tree/main/0011-container-with-most-water/) | Medium |
 <!---LeetCode Topics End-->
