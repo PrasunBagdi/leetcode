@@ -6,6 +6,7 @@
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/PrasunBagdi/leetcode/tree/main/0011-container-with-most-water/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PrasunBagdi/leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0283-move-zeroes](https://github.com/PrasunBagdi/leetcode/tree/main/0283-move-zeroes/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/PrasunBagdi/leetcode/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/PrasunBagdi/leetcode/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
 | [0896-monotonic-array](https://github.com/PrasunBagdi/leetcode/tree/main/0896-monotonic-array/) | Easy |
@@ -24,6 +25,7 @@
 | [0011-container-with-most-water](https://github.com/PrasunBagdi/leetcode/tree/main/0011-container-with-most-water/) | Medium |
 | [0125-valid-palindrome](https://github.com/PrasunBagdi/leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PrasunBagdi/leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0283-move-zeroes](https://github.com/PrasunBagdi/leetcode/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/PrasunBagdi/leetcode/tree/main/0344-reverse-string/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/PrasunBagdi/leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Binary Search
