@@ -1,18 +1,30 @@
 class Solution:
-    def frequency(self, s: str) -> dict[str,int]:
-        result = {}
-        for i in s:
-            if i in result:
-                result[i] += 1
-            else:
-                result[i] = 0
-        return result
-    
     def checkInclusion(self, s1: str, s2: str) -> bool:
         window = len(s1)
-        freq = self.frequency(s1)
-        for i in range(window, len(s2)+1):
-            current = self.frequency(s2[i-window:i])
+        if len(s2) < window:
+            return False
+        
+        freq = {}
+        for i in s1:
+            freq[i] = freq.get(i,0) + 1
+
+        current = {}
+        for i in s2[:window]:
+            current[i] = current.get(i,0) + 1
+        
+        if current == freq:
+            return True
+        
+        for i in range(window, len(s2)):
+            outgoing = s2[i-window]
+            current[outgoing] -= 1
+            if current[outgoing] == 0:
+                current.pop(outgoing)
+
+            incoming = s2[i]
+            current[incoming] = current.get(incoming,0) + 1
+        
             if current == freq:
                 return True
+        
         return False
