@@ -2,9 +2,10 @@ class Solution:
     def totalFruit(self, fruits: list[int]) -> int:
         seen = {}
         best, left = 0, 0
+        fl = fruits[left]
 
         for right in range(0, len(fruits)):
-            fl, fr = fruits[left], fruits[right]
+            fr = fruits[right]
             if fr not in seen:
                 seen[fr] = 1
                 if len(seen) == 3:
