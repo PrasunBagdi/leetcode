@@ -1,12 +1,9 @@
 class Solution:
-    def removeDuplicates(self, nums: List[int]) -> int:
-        slow, fast = 0, 1
-
-        while (fast < len(nums)):
-            if nums[fast] != nums[slow]:
-                slow += 1
-                nums[slow] = nums[fast]
-            fast += 1
-        
-        return slow+1
-            
+    def removeDuplicates(self, nums: list[int]) -> int:
+        left, right = 0, 1
+        while right<len(nums):
+            if nums[right] != nums[left]:
+                left += 1
+                nums[left] = nums[right]
+            right += 1
+        return left+1
