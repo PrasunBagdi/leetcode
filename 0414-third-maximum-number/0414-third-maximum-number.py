@@ -5,12 +5,9 @@ class Solution:
         for i in nums:
             if i not in seen:
                 if i > first:
-                    third = second
-                    second = first
-                    first = i
+                    third, second, first = second, first, i
                 elif i > second:
-                    third = second
-                    second = i
+                    third, second = second, i
                 elif i > third:
                     third = i
                 seen.add(i)
