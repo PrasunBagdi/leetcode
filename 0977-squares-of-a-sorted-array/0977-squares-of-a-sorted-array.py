@@ -1,20 +1,15 @@
 class Solution:
     def sortedSquares(self, nums: list[int]) -> list[int]:
+        left, right = 0, len(nums)-1
         result = [0] * len(nums)
-        front, end, insert = 0, len(nums)-1, len(nums)-1
-
-        while (front<=end):
-            left = abs(nums[front] ** 2)
-            right = abs(nums[end] ** 2)
-            
-            if left>right:
-                value = left
-                front += 1
-            else:
-                value = right
-                end -= 1
-            
-            result[insert] = value
-            insert -= 1
-    
+        index = -1
+        while left<=right:
+            lvalue, rvalue = abs(nums[left])**2, abs(nums[right])**2
+            if lvalue>=rvalue:
+                result[index] = lvalue
+                left += 1
+            elif lvalue<rvalue:
+                result[index] = rvalue
+                right -= 1
+            index -= 1
         return result
