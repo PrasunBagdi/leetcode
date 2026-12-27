@@ -4,12 +4,12 @@ class NumArray:
         self.nums: list[int] = nums
         self.prefix: list[int] = [0]*(len(nums)+1)
 
-        self.prefix[0], self.prefix[1] = 0, self.nums[0]
+        self.prefix[0] = self.nums[0]
         for i in range(1, len(self.nums)):
-            self.prefix[i+1] = self.prefix[i] + self.nums[i]
+            self.prefix[i] = self.prefix[i-1] + self.nums[i]
 
     def sumRange(self, left: int, right: int) -> int:
-        return self.prefix[right+1]-self.prefix[left]
+        return self.prefix[right]-self.prefix[left]+self.nums[left]
 
 
 # Your NumArray object will be instantiated and called as such:
