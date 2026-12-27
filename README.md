@@ -32,6 +32,7 @@
 | [1732-find-the-highest-altitude](https://github.com/PrasunBagdi/leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/PrasunBagdi/leetcode/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [2090-k-radius-subarray-averages](https://github.com/PrasunBagdi/leetcode/tree/main/2090-k-radius-subarray-averages/) | Medium |
+| [2574-left-and-right-sum-differences](https://github.com/PrasunBagdi/leetcode/tree/main/2574-left-and-right-sum-differences/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -112,6 +113,7 @@
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/PrasunBagdi/leetcode/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/PrasunBagdi/leetcode/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/PrasunBagdi/leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
+| [2574-left-and-right-sum-differences](https://github.com/PrasunBagdi/leetcode/tree/main/2574-left-and-right-sum-differences/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
