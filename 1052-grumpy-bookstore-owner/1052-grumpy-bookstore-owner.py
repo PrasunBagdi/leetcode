@@ -1,17 +1,17 @@
 class Solution:
     def maxSatisfied(self, customers: list[int], grumpy: list[int], minutes: int) -> int:
-        n = len(customers)
-        total = sum(customers[:minutes])
-        for i in range(minutes, n):
-            if not grumpy[i]:
-                total += customers[i]
-        best = total
-
-        for i in range(minutes, n):
-            if grumpy[i]:
-                total += customers[i]
-            if grumpy[i-minutes]:
-                total -= customers[i-minutes]
-            best = max(best, total)
-        
+        current = 0
+        for i in range(len(customers)):
+            if i<minutes:
+                current += customers[i]
+            else:
+                if not grumpy[i]:
+                    current += customers[i]
+        best = current
+        for j in range(minutes, len(customers)):
+            if grumpy[j]:
+                current += customers[j]
+            if grumpy[j-minutes]:
+                current -= customers[j-minutes]
+            best = max(best, current)
         return best
