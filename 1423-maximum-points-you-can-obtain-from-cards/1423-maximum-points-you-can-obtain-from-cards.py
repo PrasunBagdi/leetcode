@@ -1,10 +1,10 @@
 class Solution:
     def maxScore(self, cardPoints: list[int], k: int) -> int:
-        window = len(cardPoints)-k
-        current = sum(cardPoints[:window])
-        best = current
-        total = sum(cardPoints)
-        for i in range(window, len(cardPoints)):
-            current += cardPoints[i] - cardPoints[i-window]
-            best = min(best, current)
-        return total-best
+        sumL, sumR = sum(cardPoints[:k]), 0
+        best, current = sumL+sumR, 0
+        n = len(cardPoints)
+        for i in range(-1, -k-1, -1):
+            sumR += cardPoints[i]
+            sumL -= cardPoints[k+i]
+            best = max(best, sumL+sumR)
+        return best    
