@@ -1,30 +1,22 @@
 class Solution:
     def checkInclusion(self, s1: str, s2: str) -> bool:
-        window = len(s1)
-        if len(s2) < window:
-            return False
-        
-        freq = {}
+        perm = {}
         for i in s1:
-            freq[i] = freq.get(i,0) + 1
-
-        current = {}
-        for i in s2[:window]:
-            current[i] = current.get(i,0) + 1
+            perm[i] = perm.get(i,0)+1
         
-        if current == freq:
+        current = {}
+        for j in s2[:len(s1)]:
+            current[j] = current.get(j,0)+1
+        if current == perm:
             return True
         
-        for i in range(window, len(s2)):
-            outgoing = s2[i-window]
-            current[outgoing] -= 1
-            if current[outgoing] == 0:
-                current.pop(outgoing)
-
-            incoming = s2[i]
-            current[incoming] = current.get(incoming,0) + 1
-        
-            if current == freq:
+        left = 0
+        for k in s2[len(s1):]:
+            current[k] = current.get(k,0)+1
+            current[s2[left]] -= 1
+            if current[s2[left]] == 0:
+                del current[s2[left]]
+            left += 1
+            if current == perm:
                 return True
-        
         return False
