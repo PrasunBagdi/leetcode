@@ -29,6 +29,7 @@
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/PrasunBagdi/leetcode/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/PrasunBagdi/leetcode/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/PrasunBagdi/leetcode/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
+| [1732-find-the-highest-altitude](https://github.com/PrasunBagdi/leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/PrasunBagdi/leetcode/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [2090-k-radius-subarray-averages](https://github.com/PrasunBagdi/leetcode/tree/main/2090-k-radius-subarray-averages/) | Medium |
 ## Sorting
@@ -110,6 +111,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/PrasunBagdi/leetcode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/PrasunBagdi/leetcode/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/PrasunBagdi/leetcode/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [1732-find-the-highest-altitude](https://github.com/PrasunBagdi/leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
