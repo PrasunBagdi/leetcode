@@ -1,7 +1,7 @@
 class Solution:
     def leftRightDifference(self, nums: List[int]) -> List[int]:
-        if len(nums) == 1:
-            return [0]
+        # if len(nums) == 1:
+        #     return [0]
         
         n = len(nums)
         leftSum, rightSum, answer = [0]*n, [0]*n, [0]*n
