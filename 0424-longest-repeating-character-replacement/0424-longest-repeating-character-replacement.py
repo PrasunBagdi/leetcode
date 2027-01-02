@@ -7,7 +7,7 @@ class Solution:
             freq[s[right]] = freq.get(s[right], 0) + 1
             maxF = max(maxF, freq[s[right]])
             window = right-left+1
-            while window-maxF > k:
+            if window-maxF > k:
                 freq[s[left]] -= 1
                 left += 1
                 window -= 1
